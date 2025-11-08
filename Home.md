@@ -2,6 +2,8 @@
 
 # [full wiki @ibus/ibus/wiki](https://github.com/ibus/ibus/wiki)
 
+https://docs.oracle.com/cd/E53394_01/html/E54757/glmks.html
+
 # ![](http://ibus.github.io/images/logo.jpg) IBus - Intelligent Input Bus for Linux / Unix OS #
 Welcome to IBus project! It is a next generation input framework.
 
