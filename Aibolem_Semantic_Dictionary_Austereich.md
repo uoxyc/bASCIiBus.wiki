@@ -245,5 +245,27 @@ at higher image enlage height of canvas at row 451
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/179741ae-4365-4d62-844e-d38a91f8ab2a" />
 
 
+# LINKS
 
+https://aibolem.github.io/SemanticDictionary_austereich/ag.html
+
+https://aibolem.github.io/SemanticDictionary_austereich/cuneifontexample.html
+
+https://aibolem.github.io/SemanticDictionary_austereich/cuneistrokeorder.html
+
+https://aibolem.github.io/SemanticDictionary_austereich/cuneistrokestats.html
+
+https://aibolem.github.io/SemanticDictionary_austereich/demo2.html
+
+https://aibolem.github.io/SemanticDictionary_austereich/e.html
+
+https://aibolem.github.io/SemanticDictionary_austereich/il.html
+
+https://aibolem.github.io/SemanticDictionary_austereich/index.html
+
+https://aibolem.github.io/SemanticDictionary_austereich/showcase.html
+
+https://aibolem.github.io/SemanticDictionary_austereich/translator.html
+
+https://aibolem.github.io/SemanticDictionary_austereich/wordmap.html
 
