@@ -1,4 +1,4 @@
-Welcome to the bASCIiBus wiki!
+[Welcome to the bASCIiBus wiki!](https://github.com/uoxyc/bASCIiBus/wiki/Home/)
 
 
 # ![](http://ibus.github.io/images/logo.jpg) IBus - Intelligent Input Bus for Linux / Unix OS #
