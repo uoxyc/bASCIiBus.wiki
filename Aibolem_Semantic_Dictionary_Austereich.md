@@ -1,5 +1,10 @@
 [Welcome to the Aibolem_Semantic_Dictionary_Austereich](https://github.com/aibolem/SemanticDictionary_austereich/wiki)
 
+https://aibolem.github.io/SemanticDictionary_austereich/index.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/cc48ab27-904e-4a74-afa8-94231018e5c2" />
+
+
 
 https://aibolem.github.io/SemanticDictionary_austereich/demo2.html
 
