@@ -1,8 +1,12 @@
 [Welcome to the bASCIiBus wiki!](https://github.com/uoxyc/bASCIiBus/wiki/Home/)
 
-# [full wiki @ibus/ibus/wiki](https://github.com/ibus/ibus/wiki)
+# иВуз iBus
+
+# [Вуз](https://ru.wikipedia.org/wiki/Высшее_учебное_заведение)
 
 https://docs.oracle.com/cd/E53394_01/html/E54757/glmks.html
+
+# [full wiki @ibus/ibus/wiki](https://github.com/ibus/ibus/wiki)
 
 # ![](http://ibus.github.io/images/logo.jpg) IBus - Intelligent Input Bus for Linux / Unix OS #
 Welcome to IBus project! It is a next generation input framework.
